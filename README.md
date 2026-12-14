@@ -1,2 +1,2 @@
-# verbose-couscous
+# labirinto mererenda
 lairinto tipo pacmam
